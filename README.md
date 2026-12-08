@@ -5,7 +5,7 @@ Tablero interactivo para comparar indicadores de población y vivienda entre las
 <img width="1325" height="763" alt="INEGI_01-poblacion-vivienda" src="https://github.com/user-attachments/assets/a6d874ed-ab29-415f-bd57-c6df6f71f1a9" />
 
 
-[Ver el reporte en PDF](INEGI.pdf) · [Abrir el archivo de Power BI](INEGI.pbix) · [Consultar la validación](docs/validacion.md)
+[Ver el reporte en PDF](INEGI.pdf) · [Abrir el archivo de Power BI](INEGI.pbix) · [Consultar la validación](validacion.md)
 
 ## Preguntas del análisis
 
