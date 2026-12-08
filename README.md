@@ -1,35 +1,42 @@
-# Censo y Conteo de Población y Vivienda de México 2020 – Dashboard en Power BI
+# México 2020 — Población y vivienda en Power BI
 
-Exploración interactiva de la demografía mexicana a nivel estatal con datos oficiales del INEGI
+Tablero interactivo para comparar indicadores de población y vivienda entre las entidades federativas de México a partir del Censo 2020 de INEGI.
 
-## Descripción General
+![Vista de población y vivienda por entidad federativa](images/01-poblacion-vivienda.png)
 
-El Censo de Población y Vivienda 2020 es la fuente oficial de estadísticas demográficas en México.
-Este proyecto emplea Power BI para crear un tablero interactivo que permite:
+[Ver el reporte en PDF](INEGI.pdf) · [Abrir el archivo de Power BI](INEGI.pbix) · [Consultar la validación](docs/validacion.md)
 
-* Consultar la población total, femenina y masculina por estado.
+## Preguntas del análisis
 
-* Observar la distribución geográfica mediante un mapa coroplético.
+- ¿En qué entidades se concentra la población?
+- ¿Cómo cambia la comparación al agrupar las entidades por región?
+- ¿Cómo se distribuye la población de 3 años y más que habla una lengua indígena?
 
-* Comparar indicadores de vivienda, densidad y crecimiento con filtros dinámicos.
+## Resultados
 
-Navega por los distintos segmentos, selecciona estados individuales y cruza información para descubrir tendencias en segundos.
+- El censo registró 126 014 024 habitantes a nivel nacional.
+- El Estado de México fue la entidad más poblada, con 16 992 418 habitantes.
+  Colima registró 731 391 habitantes.
 
-## Datos
+## Páginas del reporte
 
-Recurso: Datos abiertos INEGI México
+1. **Población y vivienda.** Comparación de población y viviendas totales
+   por entidad, con mapa, ranking y filtro.
+2. **Comparación regional.** Población, vivienda, grupos de edad
+   y relación de hombres por cada 100 mujeres.
+3. **Lengua indígena.** Comparación de personas hablantes de 3 años y más
+   por región y sexo.
 
-Enlace: https://www.inegi.org.mx/programas/ccpv/2020/
+## Modelo y metodología
 
-## Principales Visualizaciones
+La tabla censal `INE_ENTIDAD_2020` contiene los indicadores por entidad.
+La tabla `REGIONES` identifica la agrupación regional utilizada en el tablero.
+Las medidas DAX calculan los totales y la relación hombres-mujeres según
+el filtro seleccionado.
 
-* Mapa coroplético con tooltips que muestran población y viviendas por estado.
+El análisis corresponde al Censo 2020 y describe ese momento censal.
+Las comparaciones son descriptivas.
 
-* Gráficos de barras comparativos de población femenina vs. masculina.
+## Fuente
 
-* Tarjetas KPI resaltando los estados más y menos poblados.
-
-* Tabla interactiva con orden y búsqueda rápida de indicadores.
-
-* Segmentaciones por región geográfica (Norte, Centro, Sur) y rangos de población.
-
+[INEGI — Censo de Población y Vivienda 2020](https://www.inegi.org.mx/programas/ccpv/2020/)
