@@ -1,3 +1,19 @@
+## Résumé en français
+
+Ce tableau de bord Power BI s’appuie sur le recensement 2020 de l’INEGI pour comparer les 32 entités fédérées du Mexique. Il présente des indicateurs de population et de logement, ainsi qu’une analyse régionale des personnes qui parlent une langue autochtone.
+
+J’ai créé les mesures en DAX et vérifié les résultats à partir des tableaux officiels. Par exemple, j’ai confirmé que l’écart de 273 386 personnes entre la somme des groupes d’âge et le total national correspond aux personnes dont l’âge n’est pas renseigné.
+
+[Consulter le tableau de bord (PDF, en espagnol)](INEGI.pdf) · [Voir les contrôles de validation](validacion.md)
+
+## English summary
+
+This Power BI dashboard uses Mexico’s 2020 INEGI census to compare the country’s 32 federal entities. It covers population and housing and shows how the share of people who speak an Indigenous language varies by region.
+
+I built the DAX measures and checked the results against the official census tables. For example, I confirmed that the 273,386-person gap between the sum of the age groups and the national total came from records where age was not reported.
+
+[View the dashboard (PDF, in Spanish)](INEGI.pdf) · [See the validation checks](validacion.md)
+
 # México 2020 — Población y vivienda en Power BI
 
 Tablero interactivo para comparar indicadores de población y vivienda entre las entidades federativas de México a partir del Censo 2020 de INEGI.
